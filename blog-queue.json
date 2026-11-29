@@ -1,4 +1,54 @@
 {
-  "queue": [],
-  "last_updated": "2026-11-28T06:01:03.561Z"
+  "queue": [
+    {
+      "title": "Quarter-End: Which Deals in Your Pipeline Are Real?",
+      "angle": "forecast-trust",
+      "brief": "Most pipelines are inflated going into quarter-end because nobody has cleanly separated live deals from wishful thinking. This post gives monday.com users a concrete method to trim the number down to something defensible.",
+      "description": "H2 sections: Why the pipeline total lies to you at quarter-end; The three signals that separate a live deal from a placeholder; How to score your open deals in monday.com without a new column setup; What to do with the ones that don't pass the check; How the CRM Audit Tool surfaces field completeness and owner coverage to support the cull. Target keyword: monday.com pipeline forecast accuracy. Concrete example: a 12-deal pipeline worth $340k that reduces to $190k of genuinely active, owned, complete deals after a 20-minute review.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "The Deals Nobody Closed and Nobody Killed",
+      "angle": "stale-vs-closed",
+      "brief": "Open deals that are neither progressing nor formally lost are a quiet drain on forecast accuracy and rep attention. This post sets out a simple rule for when to call it — and how to find the offenders in monday.com.",
+      "description": "H2 sections: Why deals stay open long after they should be closed; The difference between a stall and a loss; A one-rule framework for deciding when to close lost versus keep working; How to surface these deals using monday.com filters today; Where the CRM Audit Tool fits into a monthly dead-deal review. Target keyword: stalled deals monday.com. Concrete example: a rep who has 11 open deals, 4 of which haven't moved in 60 days and have collectively distorted the team forecast by $80k.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "What Slow Lead Response Is Quietly Costing Your Pipeline",
+      "angle": "response-time",
+      "brief": "The gap between a lead arriving in monday.com and a rep making first contact is rarely measured — but it's one of the most reliable predictors of whether a deal gets started at all. This post makes the cost concrete and shows how to close the gap.",
+      "description": "H2 sections: Why first-response time is a pipeline metric, not just a service metric; What the data says about response windows and conversion; How to find your current first-response gap using monday.com board data; Three changes that cut response time without hiring anyone; How the CRM Audit Tool measures response time across your board. Target keyword: lead response time monday.com CRM. Concrete example: a 5-person team discovering their average first-response time is 3.1 days, with two reps averaging under 12 hours and one averaging 6 days.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Three Boards, Three Truths: Fixing monday.com Board Sprawl",
+      "angle": "board-sprawl",
+      "brief": "When deals live across multiple boards, every report becomes a negotiation about which board to believe. This post helps monday.com users identify which board is the real one and consolidate without losing history.",
+      "description": "H2 sections: How board sprawl starts (and why it feels rational at the time); The signs that you have a board-sprawl problem; How to audit which board is actually being maintained; A consolidation approach that doesn't require migrating everything; How running the CRM Audit Tool on each board exposes which one has the healthiest data. Target keyword: monday.com multiple CRM boards. Concrete example: a sales team with one board per rep that produces three different pipeline totals in the same week — $210k, $175k, and $310k — with no way to reconcile them.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Deals That Age Quietly: Spotting Stage Drift in monday.com",
+      "angle": "deal-aging",
+      "brief": "Some deals don't stall dramatically — they just age one slow week at a time until they're embarrassingly old. This post teaches monday.com users how to spot stage drift before it becomes a write-off.",
+      "description": "H2 sections: What stage drift is and why it's different from a formal stall; How deals age by stage at different rates (and what 'too long' looks like per stage); How to measure deal age in monday.com without custom formulas; The manager conversation that aging data should trigger; How the CRM Audit Tool flags deals with no update for 30+ days as a starting point. Target keyword: deal aging monday.com pipeline. Concrete example: a discovery-stage deal entered 11 weeks ago, with 4 activity logs but no stage movement, now sitting behind 7 fresher deals no one reviews it alongside.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Which Blank Fields Actually Matter — and Which Ones Don't",
+      "angle": "data-completeness",
+      "brief": "Not every empty field in a monday.com CRM board is a problem worth fixing, but a handful of them silently break forecasts, handoffs, and reporting. This post draws the line between harmless gaps and costly ones.",
+      "description": "H2 sections: Why blanket 'fill everything in' campaigns fail; The five fields that change a real decision versus fields that are just nice to have; How to audit field completeness in monday.com without a data project; A prioritised fix order that takes under an hour; How the CRM Audit Tool measures overall field completeness and surfaces the gaps that matter. Target keyword: monday.com CRM field completeness. Concrete example: a team with 73% field completeness overall, but 100% completion on decorative fields like 'industry tag' and 0% on deal value and owner — the two fields that drive the weekly forecast.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Before You Migrate: The monday.com CRM Cleanup That Actually Matters",
+      "angle": "pre-migration",
+      "brief": "Teams about to move systems — or just upgrade their monday.com setup — tend to migrate everything, including the mess. This post defines what not to carry forward and how to do a fast, effective cleanup before the switch.",
+      "description": "H2 sections: Why migrations lock in bad data permanently; The archive rule: what qualifies as worth migrating; The four record types to cut before you export anything; How to identify dead records, unowned deals, and blank-value items in monday.com before migration day; How to use the CRM Audit Tool as a pre-migration diagnostic to get a baseline on what you're actually working with. Target keyword: monday.com CRM data cleanup before migration. Concrete example: a team preparing to restructure their monday.com workspace who discovers 38% of their open deals have no owner and 22% have no deal value — records that would have polluted every new dashboard from day one.",
+      "product": "crm-audit"
+    }
+  ],
+  "last_updated": "2026-11-29T05:00:37.325Z"
 }
