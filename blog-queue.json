@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Quarter-End: Which Deals in Your Pipeline Are Real?",
-      "angle": "forecast-trust",
-      "brief": "Most pipelines are inflated going into quarter-end because nobody has cleanly separated live deals from wishful thinking. This post gives monday.com users a concrete method to trim the number down to something defensible.",
-      "description": "H2 sections: Why the pipeline total lies to you at quarter-end; The three signals that separate a live deal from a placeholder; How to score your open deals in monday.com without a new column setup; What to do with the ones that don't pass the check; How the CRM Audit Tool surfaces field completeness and owner coverage to support the cull. Target keyword: monday.com pipeline forecast accuracy. Concrete example: a 12-deal pipeline worth $340k that reduces to $190k of genuinely active, owned, complete deals after a 20-minute review.",
-      "product": "crm-audit"
-    },
-    {
       "title": "The Deals Nobody Closed and Nobody Killed",
       "angle": "stale-vs-closed",
       "brief": "Open deals that are neither progressing nor formally lost are a quiet drain on forecast accuracy and rep attention. This post sets out a simple rule for when to call it — and how to find the offenders in monday.com.",
@@ -50,5 +43,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-11-29T05:00:37.325Z"
+  "last_updated": "2026-11-29T06:01:02.387Z"
 }
