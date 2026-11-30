@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "The Deals Nobody Closed and Nobody Killed",
-      "angle": "stale-vs-closed",
-      "brief": "Open deals that are neither progressing nor formally lost are a quiet drain on forecast accuracy and rep attention. This post sets out a simple rule for when to call it — and how to find the offenders in monday.com.",
-      "description": "H2 sections: Why deals stay open long after they should be closed; The difference between a stall and a loss; A one-rule framework for deciding when to close lost versus keep working; How to surface these deals using monday.com filters today; Where the CRM Audit Tool fits into a monthly dead-deal review. Target keyword: stalled deals monday.com. Concrete example: a rep who has 11 open deals, 4 of which haven't moved in 60 days and have collectively distorted the team forecast by $80k.",
-      "product": "crm-audit"
-    },
-    {
       "title": "What Slow Lead Response Is Quietly Costing Your Pipeline",
       "angle": "response-time",
       "brief": "The gap between a lead arriving in monday.com and a rep making first contact is rarely measured — but it's one of the most reliable predictors of whether a deal gets started at all. This post makes the cost concrete and shows how to close the gap.",
@@ -43,5 +36,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-11-29T06:01:02.387Z"
+  "last_updated": "2026-11-30T06:01:01.794Z"
 }
