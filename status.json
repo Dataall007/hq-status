@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T06:01:00.453Z",
+  "last_updated": "2026-11-30T06:01:03.348Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -106,7 +106,7 @@
           ]
         }
       },
-      "last_action": "blog published: quarter-end-which-deals-in-your-pipeline-are-real-2026-11-29",
+      "last_action": "blog published: the-deals-nobody-closed-and-nobody-killed-2026-11-30",
       "next_scheduled": "כל יום 08:00 — פוסט CRM Audit | שישי 12:00 — הצעת LinkedIn | ראשון 07:00 — תכנון שבועי",
       "tasks": [
         {
@@ -155,9 +155,9 @@
   },
   "agent_runs": {
     "bar-blog": {
-      "lastRun": "2026-11-29T06:01:03.788Z",
+      "lastRun": "2026-11-30T06:01:03.347Z",
       "status": "success",
-      "lastAction": "blog published: quarter-end-which-deals-in-your-pipeline-are-real-2026-11-29",
+      "lastAction": "blog published: the-deals-nobody-closed-and-nobody-killed-2026-11-30",
       "error": null
     },
     "bar-linkedin": {
