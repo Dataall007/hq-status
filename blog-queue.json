@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "What Slow Lead Response Is Quietly Costing Your Pipeline",
-      "angle": "response-time",
-      "brief": "The gap between a lead arriving in monday.com and a rep making first contact is rarely measured — but it's one of the most reliable predictors of whether a deal gets started at all. This post makes the cost concrete and shows how to close the gap.",
-      "description": "H2 sections: Why first-response time is a pipeline metric, not just a service metric; What the data says about response windows and conversion; How to find your current first-response gap using monday.com board data; Three changes that cut response time without hiring anyone; How the CRM Audit Tool measures response time across your board. Target keyword: lead response time monday.com CRM. Concrete example: a 5-person team discovering their average first-response time is 3.1 days, with two reps averaging under 12 hours and one averaging 6 days.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Three Boards, Three Truths: Fixing monday.com Board Sprawl",
       "angle": "board-sprawl",
       "brief": "When deals live across multiple boards, every report becomes a negotiation about which board to believe. This post helps monday.com users identify which board is the real one and consolidate without losing history.",
@@ -36,5 +29,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-11-30T06:01:01.794Z"
+  "last_updated": "2026-12-01T06:01:03.566Z"
 }
