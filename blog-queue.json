@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Three Boards, Three Truths: Fixing monday.com Board Sprawl",
-      "angle": "board-sprawl",
-      "brief": "When deals live across multiple boards, every report becomes a negotiation about which board to believe. This post helps monday.com users identify which board is the real one and consolidate without losing history.",
-      "description": "H2 sections: How board sprawl starts (and why it feels rational at the time); The signs that you have a board-sprawl problem; How to audit which board is actually being maintained; A consolidation approach that doesn't require migrating everything; How running the CRM Audit Tool on each board exposes which one has the healthiest data. Target keyword: monday.com multiple CRM boards. Concrete example: a sales team with one board per rep that produces three different pipeline totals in the same week — $210k, $175k, and $310k — with no way to reconcile them.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Deals That Age Quietly: Spotting Stage Drift in monday.com",
       "angle": "deal-aging",
       "brief": "Some deals don't stall dramatically — they just age one slow week at a time until they're embarrassingly old. This post teaches monday.com users how to spot stage drift before it becomes a write-off.",
@@ -29,5 +22,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-01T06:01:03.566Z"
+  "last_updated": "2026-12-02T06:01:01.885Z"
 }
