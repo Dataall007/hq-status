@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Deals That Age Quietly: Spotting Stage Drift in monday.com",
-      "angle": "deal-aging",
-      "brief": "Some deals don't stall dramatically — they just age one slow week at a time until they're embarrassingly old. This post teaches monday.com users how to spot stage drift before it becomes a write-off.",
-      "description": "H2 sections: What stage drift is and why it's different from a formal stall; How deals age by stage at different rates (and what 'too long' looks like per stage); How to measure deal age in monday.com without custom formulas; The manager conversation that aging data should trigger; How the CRM Audit Tool flags deals with no update for 30+ days as a starting point. Target keyword: deal aging monday.com pipeline. Concrete example: a discovery-stage deal entered 11 weeks ago, with 4 activity logs but no stage movement, now sitting behind 7 fresher deals no one reviews it alongside.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Which Blank Fields Actually Matter — and Which Ones Don't",
       "angle": "data-completeness",
       "brief": "Not every empty field in a monday.com CRM board is a problem worth fixing, but a handful of them silently break forecasts, handoffs, and reporting. This post draws the line between harmless gaps and costly ones.",
@@ -22,5 +15,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-02T06:01:01.885Z"
+  "last_updated": "2026-12-03T06:01:02.586Z"
 }
