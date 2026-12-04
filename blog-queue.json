@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Which Blank Fields Actually Matter — and Which Ones Don't",
-      "angle": "data-completeness",
-      "brief": "Not every empty field in a monday.com CRM board is a problem worth fixing, but a handful of them silently break forecasts, handoffs, and reporting. This post draws the line between harmless gaps and costly ones.",
-      "description": "H2 sections: Why blanket 'fill everything in' campaigns fail; The five fields that change a real decision versus fields that are just nice to have; How to audit field completeness in monday.com without a data project; A prioritised fix order that takes under an hour; How the CRM Audit Tool measures overall field completeness and surfaces the gaps that matter. Target keyword: monday.com CRM field completeness. Concrete example: a team with 73% field completeness overall, but 100% completion on decorative fields like 'industry tag' and 0% on deal value and owner — the two fields that drive the weekly forecast.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Before You Migrate: The monday.com CRM Cleanup That Actually Matters",
       "angle": "pre-migration",
       "brief": "Teams about to move systems — or just upgrade their monday.com setup — tend to migrate everything, including the mess. This post defines what not to carry forward and how to do a fast, effective cleanup before the switch.",
@@ -15,5 +8,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-03T06:01:02.586Z"
+  "last_updated": "2026-12-04T06:01:03.391Z"
 }
