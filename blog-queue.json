@@ -1,12 +1,4 @@
 {
-  "queue": [
-    {
-      "title": "Before You Migrate: The monday.com CRM Cleanup That Actually Matters",
-      "angle": "pre-migration",
-      "brief": "Teams about to move systems — or just upgrade their monday.com setup — tend to migrate everything, including the mess. This post defines what not to carry forward and how to do a fast, effective cleanup before the switch.",
-      "description": "H2 sections: Why migrations lock in bad data permanently; The archive rule: what qualifies as worth migrating; The four record types to cut before you export anything; How to identify dead records, unowned deals, and blank-value items in monday.com before migration day; How to use the CRM Audit Tool as a pre-migration diagnostic to get a baseline on what you're actually working with. Target keyword: monday.com CRM data cleanup before migration. Concrete example: a team preparing to restructure their monday.com workspace who discovers 38% of their open deals have no owner and 22% have no deal value — records that would have polluted every new dashboard from day one.",
-      "product": "crm-audit"
-    }
-  ],
-  "last_updated": "2026-12-04T06:01:03.391Z"
+  "queue": [],
+  "last_updated": "2026-12-05T06:01:03.685Z"
 }
