@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "The monday.com Deal Nobody Has Touched in a Month",
-      "angle": "stuck-deals",
-      "brief": "A practical look at how deals go quiet without anyone noticing, and what your board reveals when you filter for inactivity. Shows readers how to surface genuinely stuck deals versus ones that just look idle.",
-      "description": "H2s: What 30 days of silence actually means in a pipeline; How to filter monday.com for deals with no update in 30+ days; The difference between a deal that is thinking and a deal that is dead; What to do with each one you find. Target keyword: stuck deals monday.com CRM. Concrete example: a 'hot' enterprise deal that slipped two stages back in activity but never moved in stage, sitting at Proposal Sent for 47 days with no log entry.",
-      "product": "crm-audit"
-    },
-    {
       "title": "When Your monday.com Pipeline Total Is a Number You Can't Defend",
       "angle": "forecast-trust",
       "brief": "Walks through why the headline pipeline figure in monday.com often overstates real opportunity, and gives readers a step-by-step way to find the number they can actually stand behind in a meeting.",
@@ -50,5 +43,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-06T05:00:33.626Z"
+  "last_updated": "2026-12-06T06:01:02.229Z"
 }
