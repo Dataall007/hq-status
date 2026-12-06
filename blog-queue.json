@@ -1,4 +1,54 @@
 {
-  "queue": [],
-  "last_updated": "2026-12-05T06:01:03.685Z"
+  "queue": [
+    {
+      "title": "The monday.com Deal Nobody Has Touched in a Month",
+      "angle": "stuck-deals",
+      "brief": "A practical look at how deals go quiet without anyone noticing, and what your board reveals when you filter for inactivity. Shows readers how to surface genuinely stuck deals versus ones that just look idle.",
+      "description": "H2s: What 30 days of silence actually means in a pipeline; How to filter monday.com for deals with no update in 30+ days; The difference between a deal that is thinking and a deal that is dead; What to do with each one you find. Target keyword: stuck deals monday.com CRM. Concrete example: a 'hot' enterprise deal that slipped two stages back in activity but never moved in stage, sitting at Proposal Sent for 47 days with no log entry.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "When Your monday.com Pipeline Total Is a Number You Can't Defend",
+      "angle": "forecast-trust",
+      "brief": "Walks through why the headline pipeline figure in monday.com often overstates real opportunity, and gives readers a step-by-step way to find the number they can actually stand behind in a meeting.",
+      "description": "H2s: Why the top-line pipeline number is usually wrong; The three types of deal that inflate it silently; How to calculate a defensible pipeline value from your monday.com board; The number to bring to your next forecast call. Target keyword: monday.com pipeline forecast accuracy. Concrete example: a sales manager whose board shows $420k in open deals but after filtering for no-owner, no-value, and no-activity records the real working pipeline is $190k.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Reps Are Logging Updates — So Why Isn't the Stage Moving?",
+      "angle": "stage-consistency",
+      "brief": "Explores the gap between activity volume and stage progression, and what it usually means about how stages are defined (or not) across the team. Helps readers diagnose whether their stages have real exit criteria.",
+      "description": "H2s: What it means when activity goes up but stage stays flat; The exit-criteria problem most teams never fix; How to audit a single stage across all reps in monday.com; Writing one exit criterion that actually sticks. Target keyword: monday.com pipeline stage consistency. Concrete example: three reps all using 'Negotiation' differently — one enters it after a verbal yes, one after a formal quote, one after legal review begins — producing an unreadable stage distribution.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Deals With No Value: The Invisible Gap in Your monday.com Board",
+      "angle": "value-missing",
+      "brief": "Covers how deals recorded without a monetary amount silently corrupt pipeline totals and what to do about it without launching a data-entry project. Introduces the audit as the fastest way to find them all at once.",
+      "description": "H2s: How zero-value deals end up in a pipeline; What they do to your revenue forecast; How many is too many; A triage rule for estimating value without guessing; Making the field harder to skip on new deals. Target keyword: missing deal value monday.com CRM. Concrete example: a team of seven with 34 open deals, twelve of which carry no amount — meaning nearly a third of the pipeline contributes nothing to the forecast total.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "5 monday.com Board Habits That Take Under 10 Minutes a Week",
+      "angle": "sales-hygiene",
+      "brief": "A short, repeatable maintenance routine designed for sales reps, not ops managers — covering the five checks that keep a monday.com CRM accurate without feeling like admin.",
+      "description": "H2s: Why CRM hygiene fails when it feels optional; The five checks (owner assigned, close date current, stage matches last activity, value filled, next action logged); How to build this into a Friday rhythm without a manager chasing it; What breaks down when even one check is skipped. Target keyword: monday.com CRM maintenance routine. Concrete example: a five-person team that reduced stale deals from 21 to 4 within a month by running a shared 10-minute Friday board review.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Whose Deal Is This? Spotting Unowned Records in monday.com",
+      "angle": "unowned-records",
+      "brief": "Looks at how records end up with no owner — usually after someone leaves or a handoff goes quiet — and gives a practical method for reassigning them without a full pipeline reshuffle.",
+      "description": "H2s: The three ways a deal loses its owner in monday.com; Why unowned records survive for months unnoticed; How to surface all owner-blank deals in a single filter; A reassignment rule that doesn't require a team meeting; How to prevent new unowned deals from slipping through. Target keyword: unowned deals monday.com CRM. Concrete example: a rep who left in March — by June her board still shows 11 open deals assigned to her name, two of which had live contacts still waiting on follow-up.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Too Many Deals at the Top: What a Lopsided Pipeline Signals",
+      "angle": "pipeline-shape",
+      "brief": "Explains what an overloaded early-stage pipeline usually means about lead quality, follow-through, or stage definitions, and how to read the shape of your monday.com board as a diagnostic rather than a vanity metric.",
+      "description": "H2s: How to read stage distribution as a health signal; What a top-heavy pipeline actually means; The middle-stage drop-off problem; When a full pipeline is a warning, not a win; One structural fix that changes what you see next quarter. Target keyword: monday.com pipeline shape analysis. Concrete example: a board where 68% of all open deals sit in Qualification or Discovery with almost nothing in Proposal or Negotiation — signalling either a conversion problem or deals being created and forgotten.",
+      "product": "crm-audit"
+    }
+  ],
+  "last_updated": "2026-12-06T05:00:33.626Z"
 }
