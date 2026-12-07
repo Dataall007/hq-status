@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "When Your monday.com Pipeline Total Is a Number You Can't Defend",
-      "angle": "forecast-trust",
-      "brief": "Walks through why the headline pipeline figure in monday.com often overstates real opportunity, and gives readers a step-by-step way to find the number they can actually stand behind in a meeting.",
-      "description": "H2s: Why the top-line pipeline number is usually wrong; The three types of deal that inflate it silently; How to calculate a defensible pipeline value from your monday.com board; The number to bring to your next forecast call. Target keyword: monday.com pipeline forecast accuracy. Concrete example: a sales manager whose board shows $420k in open deals but after filtering for no-owner, no-value, and no-activity records the real working pipeline is $190k.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Reps Are Logging Updates — So Why Isn't the Stage Moving?",
       "angle": "stage-consistency",
       "brief": "Explores the gap between activity volume and stage progression, and what it usually means about how stages are defined (or not) across the team. Helps readers diagnose whether their stages have real exit criteria.",
@@ -43,5 +36,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-06T06:01:02.229Z"
+  "last_updated": "2026-12-07T06:01:02.228Z"
 }
