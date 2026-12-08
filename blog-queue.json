@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Reps Are Logging Updates — So Why Isn't the Stage Moving?",
-      "angle": "stage-consistency",
-      "brief": "Explores the gap between activity volume and stage progression, and what it usually means about how stages are defined (or not) across the team. Helps readers diagnose whether their stages have real exit criteria.",
-      "description": "H2s: What it means when activity goes up but stage stays flat; The exit-criteria problem most teams never fix; How to audit a single stage across all reps in monday.com; Writing one exit criterion that actually sticks. Target keyword: monday.com pipeline stage consistency. Concrete example: three reps all using 'Negotiation' differently — one enters it after a verbal yes, one after a formal quote, one after legal review begins — producing an unreadable stage distribution.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Deals With No Value: The Invisible Gap in Your monday.com Board",
       "angle": "value-missing",
       "brief": "Covers how deals recorded without a monetary amount silently corrupt pipeline totals and what to do about it without launching a data-entry project. Introduces the audit as the fastest way to find them all at once.",
@@ -36,5 +29,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-07T06:01:02.228Z"
+  "last_updated": "2026-12-08T06:01:01.930Z"
 }
