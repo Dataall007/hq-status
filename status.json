@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T06:01:00.386Z",
+  "last_updated": "2026-12-08T06:01:03.468Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -106,7 +106,7 @@
           ]
         }
       },
-      "last_action": "blog published: when-your-monday-com-pipeline-total-is-a-number-you-can-t-defend-2026-12-07",
+      "last_action": "blog published: reps-are-logging-updates-so-why-isn-t-the-stage-moving-2026-12-08",
       "next_scheduled": "כל יום 08:00 — פוסט CRM Audit | שישי 12:00 — הצעת LinkedIn | ראשון 07:00 — תכנון שבועי",
       "tasks": [
         {
@@ -155,9 +155,9 @@
   },
   "agent_runs": {
     "bar-blog": {
-      "lastRun": "2026-12-07T06:01:03.913Z",
+      "lastRun": "2026-12-08T06:01:03.468Z",
       "status": "success",
-      "lastAction": "blog published: when-your-monday-com-pipeline-total-is-a-number-you-can-t-defend-2026-12-07",
+      "lastAction": "blog published: reps-are-logging-updates-so-why-isn-t-the-stage-moving-2026-12-08",
       "error": null
     },
     "bar-linkedin": {
