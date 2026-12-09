@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Deals With No Value: The Invisible Gap in Your monday.com Board",
-      "angle": "value-missing",
-      "brief": "Covers how deals recorded without a monetary amount silently corrupt pipeline totals and what to do about it without launching a data-entry project. Introduces the audit as the fastest way to find them all at once.",
-      "description": "H2s: How zero-value deals end up in a pipeline; What they do to your revenue forecast; How many is too many; A triage rule for estimating value without guessing; Making the field harder to skip on new deals. Target keyword: missing deal value monday.com CRM. Concrete example: a team of seven with 34 open deals, twelve of which carry no amount — meaning nearly a third of the pipeline contributes nothing to the forecast total.",
-      "product": "crm-audit"
-    },
-    {
       "title": "5 monday.com Board Habits That Take Under 10 Minutes a Week",
       "angle": "sales-hygiene",
       "brief": "A short, repeatable maintenance routine designed for sales reps, not ops managers — covering the five checks that keep a monday.com CRM accurate without feeling like admin.",
@@ -29,5 +22,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-08T06:01:01.930Z"
+  "last_updated": "2026-12-09T06:01:01.718Z"
 }
