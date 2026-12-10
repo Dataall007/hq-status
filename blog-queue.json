@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "5 monday.com Board Habits That Take Under 10 Minutes a Week",
-      "angle": "sales-hygiene",
-      "brief": "A short, repeatable maintenance routine designed for sales reps, not ops managers — covering the five checks that keep a monday.com CRM accurate without feeling like admin.",
-      "description": "H2s: Why CRM hygiene fails when it feels optional; The five checks (owner assigned, close date current, stage matches last activity, value filled, next action logged); How to build this into a Friday rhythm without a manager chasing it; What breaks down when even one check is skipped. Target keyword: monday.com CRM maintenance routine. Concrete example: a five-person team that reduced stale deals from 21 to 4 within a month by running a shared 10-minute Friday board review.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Whose Deal Is This? Spotting Unowned Records in monday.com",
       "angle": "unowned-records",
       "brief": "Looks at how records end up with no owner — usually after someone leaves or a handoff goes quiet — and gives a practical method for reassigning them without a full pipeline reshuffle.",
@@ -22,5 +15,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-09T06:01:01.718Z"
+  "last_updated": "2026-12-10T06:01:03.915Z"
 }
