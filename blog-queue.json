@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Whose Deal Is This? Spotting Unowned Records in monday.com",
-      "angle": "unowned-records",
-      "brief": "Looks at how records end up with no owner — usually after someone leaves or a handoff goes quiet — and gives a practical method for reassigning them without a full pipeline reshuffle.",
-      "description": "H2s: The three ways a deal loses its owner in monday.com; Why unowned records survive for months unnoticed; How to surface all owner-blank deals in a single filter; A reassignment rule that doesn't require a team meeting; How to prevent new unowned deals from slipping through. Target keyword: unowned deals monday.com CRM. Concrete example: a rep who left in March — by June her board still shows 11 open deals assigned to her name, two of which had live contacts still waiting on follow-up.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Too Many Deals at the Top: What a Lopsided Pipeline Signals",
       "angle": "pipeline-shape",
       "brief": "Explains what an overloaded early-stage pipeline usually means about lead quality, follow-through, or stage definitions, and how to read the shape of your monday.com board as a diagnostic rather than a vanity metric.",
@@ -15,5 +8,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-10T06:01:03.915Z"
+  "last_updated": "2026-12-11T06:01:33.958Z"
 }
