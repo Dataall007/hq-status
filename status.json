@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T10:00:18.766Z",
+  "last_updated": "2026-12-11T10:00:20.762Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -106,7 +106,7 @@
           ]
         }
       },
-      "last_action": "blog published: whose-deal-is-this-spotting-unowned-records-in-monday-com-2026-12-11",
+      "last_action": "linkedin proposal: Proof | 11 בדצמבר 2026",
       "next_scheduled": "כל יום 08:00 — פוסט CRM Audit | שישי 12:00 — הצעת LinkedIn | ראשון 07:00 — תכנון שבועי",
       "tasks": [
         {
@@ -161,9 +161,9 @@
       "error": null
     },
     "bar-linkedin": {
-      "lastRun": "2026-12-04T10:00:20.309Z",
+      "lastRun": "2026-12-11T10:00:20.762Z",
       "status": "success",
-      "lastAction": "linkedin proposal: Proof | 4 בדצמבר 2026",
+      "lastAction": "linkedin proposal: Proof | 11 בדצמבר 2026",
       "error": null
     },
     "routine-email": {
