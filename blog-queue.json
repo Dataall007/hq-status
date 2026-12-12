@@ -1,12 +1,4 @@
 {
-  "queue": [
-    {
-      "title": "Too Many Deals at the Top: What a Lopsided Pipeline Signals",
-      "angle": "pipeline-shape",
-      "brief": "Explains what an overloaded early-stage pipeline usually means about lead quality, follow-through, or stage definitions, and how to read the shape of your monday.com board as a diagnostic rather than a vanity metric.",
-      "description": "H2s: How to read stage distribution as a health signal; What a top-heavy pipeline actually means; The middle-stage drop-off problem; When a full pipeline is a warning, not a win; One structural fix that changes what you see next quarter. Target keyword: monday.com pipeline shape analysis. Concrete example: a board where 68% of all open deals sit in Qualification or Discovery with almost nothing in Proposal or Negotiation — signalling either a conversion problem or deals being created and forgotten.",
-      "product": "crm-audit"
-    }
-  ],
-  "last_updated": "2026-12-11T06:01:33.958Z"
+  "queue": [],
+  "last_updated": "2026-12-12T06:01:02.431Z"
 }
