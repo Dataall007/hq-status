@@ -1,4 +1,54 @@
 {
-  "queue": [],
-  "last_updated": "2026-12-12T06:01:02.431Z"
+  "queue": [
+    {
+      "title": "The Deals Your Team Called Hot — Three Weeks Ago",
+      "angle": "stuck-deals",
+      "brief": "Explores how deals labelled as high-priority go untouched for weeks while still inflating pipeline confidence, and how to surface them before the quarter closes.",
+      "description": "H2 sections: Why 'hot' deals go cold without anyone noticing; The 30-day no-activity threshold and what it reveals; How to pull every stale priority deal from your monday.com board; What to do once you find them. Target keyword: stale deals monday.com CRM. Concrete example: a deal marked high-priority in week two of the quarter that shows no update, no stage change, and no logged contact by week six.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Why Two Dashboards Show a Different Pipeline Total",
+      "angle": "reporting-trust",
+      "brief": "Covers the specific reasons monday.com users end up with conflicting pipeline figures across boards or reports, and how to find the single number worth trusting.",
+      "description": "H2 sections: How filter settings silently change your totals; The board scope problem — which items get counted; Stage inclusion errors that inflate or deflate the number; Picking one authoritative view and sticking to it. Target keyword: monday.com pipeline report discrepancy. Concrete example: a sales manager whose board filter excludes a specific status, producing a figure £40k lower than what the rep's personal dashboard shows.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "The Stage Your Deals Never Seem to Leave",
+      "angle": "stage-consistency",
+      "brief": "Looks at a single pipeline stage that accumulates deals over time, and diagnoses whether the problem is a definition gap, an exit-criteria problem, or genuine blockage.",
+      "description": "H2 sections: How to spot a stage that's collecting rather than converting; The difference between a bottleneck and a definition problem; Writing exit criteria for the stage everyone skips past differently; Running the check in monday.com without a custom report. Target keyword: pipeline stage bottleneck monday.com. Concrete example: five reps all use 'Negotiation' to mean different things — one enters it after a verbal yes, another after a signed term sheet — causing the stage to look permanently congested.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Contacts With No Company: The CRM Link Nobody Fixed",
+      "angle": "data-completeness",
+      "brief": "Focuses specifically on contact records that exist without a linked company in monday.com, and why this single missing relationship quietly undermines account visibility and outreach.",
+      "description": "H2 sections: Why contact–company links break and how often; What you lose when a contact floats free — no account context, no deal association; The fields that matter most for account-based work; A triage approach to fixing orphaned contacts without a full data project. Target keyword: orphaned contacts monday.com CRM. Concrete example: a contact record for a decision-maker at a mid-market prospect that was created during a call but never linked to the company item, meaning the account shows zero contacts when reviewed before a renewal.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Before You Reshuffle the Team, Audit Who Owns What",
+      "angle": "unowned-records",
+      "brief": "Addresses the specific moment before a sales team restructure or territory change when unowned records need to be identified and assigned, so the reshuffle doesn't inherit the previous mess.",
+      "description": "H2 sections: Why restructures create a second wave of unowned deals; What to check in monday.com before changing ownership rules; The difference between unowned and mis-assigned; Assigning ownership at scale without a manual triage session. Target keyword: reassign deals monday.com CRM audit. Concrete example: a team of eight reps restructured into two regional pods, where seventeen deals had no owner because the previous rep left mid-quarter and the records were never reassigned before the new structure went live.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Close Dates That Moved Five Times and What They're Hiding",
+      "angle": "close-dates",
+      "brief": "Examines deals where the close date has been pushed repeatedly, arguing that serial date movement is a data-quality signal as much as a forecasting problem, and showing how to identify the pattern.",
+      "description": "H2 sections: Why reps move close dates instead of changing stage; The difference between one slip and a pattern; How repeated date movement distorts weighted pipeline; Spotting the pattern in monday.com without digging through every item manually. Target keyword: close date accuracy monday.com pipeline. Concrete example: a deal that entered the pipeline in January with a February close date, now sitting in May with a June date — moved four times, stage unchanged, no note explaining any push.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "What a 5-Person Team Should Stop Tracking in Their CRM",
+      "angle": "small-team",
+      "brief": "Gives small sales teams a concrete list of CRM fields and habits to deprioritise so they can focus maintenance effort on the data that actually changes decisions.",
+      "description": "H2 sections: The CRM overhead that makes sense at fifty reps but not at five; Fields that generate noise without informing action; The minimum data set that keeps a small pipeline readable; How to decide what to stop without losing anything that matters. Target keyword: monday.com CRM for small sales teams. Concrete example: a five-person team maintaining twelve custom fields per deal, only three of which are ever referenced in a pipeline review — the rest are filled inconsistently and ignored.",
+      "product": "crm-audit"
+    }
+  ],
+  "last_updated": "2026-12-13T05:00:31.637Z"
 }
