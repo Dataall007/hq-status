@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "The Deals Your Team Called Hot — Three Weeks Ago",
-      "angle": "stuck-deals",
-      "brief": "Explores how deals labelled as high-priority go untouched for weeks while still inflating pipeline confidence, and how to surface them before the quarter closes.",
-      "description": "H2 sections: Why 'hot' deals go cold without anyone noticing; The 30-day no-activity threshold and what it reveals; How to pull every stale priority deal from your monday.com board; What to do once you find them. Target keyword: stale deals monday.com CRM. Concrete example: a deal marked high-priority in week two of the quarter that shows no update, no stage change, and no logged contact by week six.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Why Two Dashboards Show a Different Pipeline Total",
       "angle": "reporting-trust",
       "brief": "Covers the specific reasons monday.com users end up with conflicting pipeline figures across boards or reports, and how to find the single number worth trusting.",
@@ -50,5 +43,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-13T05:00:31.637Z"
+  "last_updated": "2026-12-13T06:01:02.785Z"
 }
