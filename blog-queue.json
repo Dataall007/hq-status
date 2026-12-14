@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Why Two Dashboards Show a Different Pipeline Total",
-      "angle": "reporting-trust",
-      "brief": "Covers the specific reasons monday.com users end up with conflicting pipeline figures across boards or reports, and how to find the single number worth trusting.",
-      "description": "H2 sections: How filter settings silently change your totals; The board scope problem — which items get counted; Stage inclusion errors that inflate or deflate the number; Picking one authoritative view and sticking to it. Target keyword: monday.com pipeline report discrepancy. Concrete example: a sales manager whose board filter excludes a specific status, producing a figure £40k lower than what the rep's personal dashboard shows.",
-      "product": "crm-audit"
-    },
-    {
       "title": "The Stage Your Deals Never Seem to Leave",
       "angle": "stage-consistency",
       "brief": "Looks at a single pipeline stage that accumulates deals over time, and diagnoses whether the problem is a definition gap, an exit-criteria problem, or genuine blockage.",
@@ -43,5 +36,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-13T06:01:02.785Z"
+  "last_updated": "2026-12-14T06:01:03.940Z"
 }
