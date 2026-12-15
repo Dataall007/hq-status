@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "The Stage Your Deals Never Seem to Leave",
-      "angle": "stage-consistency",
-      "brief": "Looks at a single pipeline stage that accumulates deals over time, and diagnoses whether the problem is a definition gap, an exit-criteria problem, or genuine blockage.",
-      "description": "H2 sections: How to spot a stage that's collecting rather than converting; The difference between a bottleneck and a definition problem; Writing exit criteria for the stage everyone skips past differently; Running the check in monday.com without a custom report. Target keyword: pipeline stage bottleneck monday.com. Concrete example: five reps all use 'Negotiation' to mean different things — one enters it after a verbal yes, another after a signed term sheet — causing the stage to look permanently congested.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Contacts With No Company: The CRM Link Nobody Fixed",
       "angle": "data-completeness",
       "brief": "Focuses specifically on contact records that exist without a linked company in monday.com, and why this single missing relationship quietly undermines account visibility and outreach.",
@@ -36,5 +29,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-14T06:01:03.940Z"
+  "last_updated": "2026-12-15T06:01:02.342Z"
 }
