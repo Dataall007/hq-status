@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Contacts With No Company: The CRM Link Nobody Fixed",
-      "angle": "data-completeness",
-      "brief": "Focuses specifically on contact records that exist without a linked company in monday.com, and why this single missing relationship quietly undermines account visibility and outreach.",
-      "description": "H2 sections: Why contact–company links break and how often; What you lose when a contact floats free — no account context, no deal association; The fields that matter most for account-based work; A triage approach to fixing orphaned contacts without a full data project. Target keyword: orphaned contacts monday.com CRM. Concrete example: a contact record for a decision-maker at a mid-market prospect that was created during a call but never linked to the company item, meaning the account shows zero contacts when reviewed before a renewal.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Before You Reshuffle the Team, Audit Who Owns What",
       "angle": "unowned-records",
       "brief": "Addresses the specific moment before a sales team restructure or territory change when unowned records need to be identified and assigned, so the reshuffle doesn't inherit the previous mess.",
@@ -29,5 +22,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-15T06:01:02.342Z"
+  "last_updated": "2026-12-16T06:01:01.459Z"
 }
