@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Before You Reshuffle the Team, Audit Who Owns What",
-      "angle": "unowned-records",
-      "brief": "Addresses the specific moment before a sales team restructure or territory change when unowned records need to be identified and assigned, so the reshuffle doesn't inherit the previous mess.",
-      "description": "H2 sections: Why restructures create a second wave of unowned deals; What to check in monday.com before changing ownership rules; The difference between unowned and mis-assigned; Assigning ownership at scale without a manual triage session. Target keyword: reassign deals monday.com CRM audit. Concrete example: a team of eight reps restructured into two regional pods, where seventeen deals had no owner because the previous rep left mid-quarter and the records were never reassigned before the new structure went live.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Close Dates That Moved Five Times and What They're Hiding",
       "angle": "close-dates",
       "brief": "Examines deals where the close date has been pushed repeatedly, arguing that serial date movement is a data-quality signal as much as a forecasting problem, and showing how to identify the pattern.",
@@ -22,5 +15,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-16T06:01:01.459Z"
+  "last_updated": "2026-12-17T06:01:02.068Z"
 }
