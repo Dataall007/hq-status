@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Close Dates That Moved Five Times and What They're Hiding",
-      "angle": "close-dates",
-      "brief": "Examines deals where the close date has been pushed repeatedly, arguing that serial date movement is a data-quality signal as much as a forecasting problem, and showing how to identify the pattern.",
-      "description": "H2 sections: Why reps move close dates instead of changing stage; The difference between one slip and a pattern; How repeated date movement distorts weighted pipeline; Spotting the pattern in monday.com without digging through every item manually. Target keyword: close date accuracy monday.com pipeline. Concrete example: a deal that entered the pipeline in January with a February close date, now sitting in May with a June date — moved four times, stage unchanged, no note explaining any push.",
-      "product": "crm-audit"
-    },
-    {
       "title": "What a 5-Person Team Should Stop Tracking in Their CRM",
       "angle": "small-team",
       "brief": "Gives small sales teams a concrete list of CRM fields and habits to deprioritise so they can focus maintenance effort on the data that actually changes decisions.",
@@ -15,5 +8,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-17T06:01:02.068Z"
+  "last_updated": "2026-12-18T06:01:04.204Z"
 }
