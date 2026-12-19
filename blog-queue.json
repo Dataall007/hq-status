@@ -1,12 +1,4 @@
 {
-  "queue": [
-    {
-      "title": "What a 5-Person Team Should Stop Tracking in Their CRM",
-      "angle": "small-team",
-      "brief": "Gives small sales teams a concrete list of CRM fields and habits to deprioritise so they can focus maintenance effort on the data that actually changes decisions.",
-      "description": "H2 sections: The CRM overhead that makes sense at fifty reps but not at five; Fields that generate noise without informing action; The minimum data set that keeps a small pipeline readable; How to decide what to stop without losing anything that matters. Target keyword: monday.com CRM for small sales teams. Concrete example: a five-person team maintaining twelve custom fields per deal, only three of which are ever referenced in a pipeline review — the rest are filled inconsistently and ignored.",
-      "product": "crm-audit"
-    }
-  ],
-  "last_updated": "2026-12-18T06:01:04.204Z"
+  "queue": [],
+  "last_updated": "2026-12-19T06:01:03.598Z"
 }
