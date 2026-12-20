@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Can You Defend Your Pipeline Number in 10 Minutes?",
-      "angle": "forecast-trust",
-      "brief": "Most pipeline totals fall apart the moment someone asks a follow-up question. This post shows monday.com users how to pressure-test their number before it matters.",
-      "description": "H2s: Why pipeline totals lie by default; The three deal types inflating your number; What 'defendable' actually means; Running the check in monday.com; Introducing the CRM Audit Tool as the starting point. Target keyword: monday.com pipeline forecast accuracy. Concrete example: a $280k pipeline that shrinks to $140k once stale, ownerless, and valueless deals are removed.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Stage Drift Costs More Than a Lost Deal — Here's Why",
       "angle": "deal-aging",
       "brief": "Deals that age quietly inside a stage don't show up as problems until it's too late. This post helps monday.com users spot and act on stage drift before it distorts the whole pipeline.",
@@ -50,5 +43,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-20T05:00:55.003Z"
+  "last_updated": "2026-12-20T06:01:01.704Z"
 }
