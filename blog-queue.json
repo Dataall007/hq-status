@@ -1,4 +1,54 @@
 {
-  "queue": [],
-  "last_updated": "2026-12-19T06:01:03.598Z"
+  "queue": [
+    {
+      "title": "Can You Defend Your Pipeline Number in 10 Minutes?",
+      "angle": "forecast-trust",
+      "brief": "Most pipeline totals fall apart the moment someone asks a follow-up question. This post shows monday.com users how to pressure-test their number before it matters.",
+      "description": "H2s: Why pipeline totals lie by default; The three deal types inflating your number; What 'defendable' actually means; Running the check in monday.com; Introducing the CRM Audit Tool as the starting point. Target keyword: monday.com pipeline forecast accuracy. Concrete example: a $280k pipeline that shrinks to $140k once stale, ownerless, and valueless deals are removed.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Stage Drift Costs More Than a Lost Deal — Here's Why",
+      "angle": "deal-aging",
+      "brief": "Deals that age quietly inside a stage don't show up as problems until it's too late. This post helps monday.com users spot and act on stage drift before it distorts the whole pipeline.",
+      "description": "H2s: What stage drift actually is; Why it hides in plain sight on monday.com boards; The cost of leaving drifting deals open; How to spot it without a custom report; What to do once you find it; CRM Audit Tool as the diagnostic. Target keyword: deal stage drift monday.com. Concrete example: a deal sitting in Proposal for 47 days with three logged updates but no stage movement.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "What Nobody Tells You About Duplicate Deals in monday.com",
+      "angle": "duplicate-records",
+      "brief": "Duplicate deals don't just inflate your pipeline — they split activity history, confuse ownership, and make reporting unreliable. This post explains how they form and how to clean them up.",
+      "description": "H2s: How duplicates get created in monday.com; The three signals that suggest a duplicate; Which copy to keep and what to merge; Stopping duplicates at the point of entry; CRM Audit Tool as a first-pass check. Target keyword: duplicate deals monday.com CRM. Concrete example: the same prospect entered by two reps after separate inbound calls, now showing double the value in pipeline.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Your Pipeline Has a Middle — Is Anything Actually in It?",
+      "angle": "pipeline-shape",
+      "brief": "An empty middle of the pipeline is a warning sign most teams miss because they're focused on the top. This post helps monday.com users read their stage distribution and understand what a hollow pipeline means for next quarter.",
+      "description": "H2s: What a healthy pipeline shape looks like; Why the middle empties out; The difference between a busy pipeline and a productive one; Reading your stage distribution in monday.com; What to do when the middle is sparse; CRM Audit Tool for shape analysis. Target keyword: monday.com pipeline stage distribution. Concrete example: 18 deals in Prospecting, 2 in Negotiation, and a forecast that relies on them closing this quarter.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Marketing Handed It Off — Did Sales Ever Pick It Up?",
+      "angle": "handoff-gaps",
+      "brief": "The gap between marketing and sales is where leads quietly die. This post shows monday.com teams how to find the records that crossed the handoff line but never got a real owner or first action.",
+      "description": "H2s: Where handoff gaps happen in monday.com; The difference between assigned and actually owned; Signs a lead was dropped at the handoff; Checking owner coverage and first response in monday.com; CRM Audit Tool as the handoff health check. Target keyword: sales marketing handoff monday.com CRM. Concrete example: 11 leads marked as passed to sales over 30 days, six with no logged activity and four with no owner.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Reps Are Back From Break — Your Pipeline Isn't Ready",
+      "angle": "post-vacation",
+      "brief": "Returning from time off to a pipeline nobody touched is a specific, recoverable problem — if you triage in the right order. This post gives monday.com users a clear catch-up sequence.",
+      "description": "H2s: Why pipelines decay faster than you expect; What to check first when you're back; Deals that moved while you were out vs deals that should have moved; The catch-up order that matters; CRM Audit Tool as the re-entry check. Target keyword: monday.com pipeline review after holiday. Concrete example: a rep returning after 10 days to find three close dates now in the past and two deals with no owner after a colleague left.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "No Ops Person? Here Is the CRM Routine That Still Works",
+      "angle": "small-team",
+      "brief": "Small teams skip CRM hygiene because there's no one dedicated to it — but the minimum that actually works is simpler than most people think. This post gives a sustainable, no-ops routine for monday.com users.",
+      "description": "H2s: Why small teams abandon CRM hygiene; The fields and checks that actually matter at five people; What you can safely ignore; A 15-minute weekly routine that holds; CRM Audit Tool as the weekly trigger. Target keyword: monday.com CRM hygiene small team. Concrete example: a five-person team that reduced pipeline noise by cutting their tracked fields from 22 to 9 and running one weekly board check.",
+      "product": "crm-audit"
+    }
+  ],
+  "last_updated": "2026-12-20T05:00:55.003Z"
 }
