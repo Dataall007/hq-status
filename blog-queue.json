@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Stage Drift Costs More Than a Lost Deal — Here's Why",
-      "angle": "deal-aging",
-      "brief": "Deals that age quietly inside a stage don't show up as problems until it's too late. This post helps monday.com users spot and act on stage drift before it distorts the whole pipeline.",
-      "description": "H2s: What stage drift actually is; Why it hides in plain sight on monday.com boards; The cost of leaving drifting deals open; How to spot it without a custom report; What to do once you find it; CRM Audit Tool as the diagnostic. Target keyword: deal stage drift monday.com. Concrete example: a deal sitting in Proposal for 47 days with three logged updates but no stage movement.",
-      "product": "crm-audit"
-    },
-    {
       "title": "What Nobody Tells You About Duplicate Deals in monday.com",
       "angle": "duplicate-records",
       "brief": "Duplicate deals don't just inflate your pipeline — they split activity history, confuse ownership, and make reporting unreliable. This post explains how they form and how to clean them up.",
@@ -43,5 +36,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-20T06:01:01.704Z"
+  "last_updated": "2026-12-21T06:01:01.274Z"
 }
