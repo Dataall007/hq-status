@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "What Nobody Tells You About Duplicate Deals in monday.com",
-      "angle": "duplicate-records",
-      "brief": "Duplicate deals don't just inflate your pipeline — they split activity history, confuse ownership, and make reporting unreliable. This post explains how they form and how to clean them up.",
-      "description": "H2s: How duplicates get created in monday.com; The three signals that suggest a duplicate; Which copy to keep and what to merge; Stopping duplicates at the point of entry; CRM Audit Tool as a first-pass check. Target keyword: duplicate deals monday.com CRM. Concrete example: the same prospect entered by two reps after separate inbound calls, now showing double the value in pipeline.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Your Pipeline Has a Middle — Is Anything Actually in It?",
       "angle": "pipeline-shape",
       "brief": "An empty middle of the pipeline is a warning sign most teams miss because they're focused on the top. This post helps monday.com users read their stage distribution and understand what a hollow pipeline means for next quarter.",
@@ -36,5 +29,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-21T06:01:01.274Z"
+  "last_updated": "2026-12-22T06:01:02.710Z"
 }
