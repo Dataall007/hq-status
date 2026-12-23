@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Your Pipeline Has a Middle — Is Anything Actually in It?",
-      "angle": "pipeline-shape",
-      "brief": "An empty middle of the pipeline is a warning sign most teams miss because they're focused on the top. This post helps monday.com users read their stage distribution and understand what a hollow pipeline means for next quarter.",
-      "description": "H2s: What a healthy pipeline shape looks like; Why the middle empties out; The difference between a busy pipeline and a productive one; Reading your stage distribution in monday.com; What to do when the middle is sparse; CRM Audit Tool for shape analysis. Target keyword: monday.com pipeline stage distribution. Concrete example: 18 deals in Prospecting, 2 in Negotiation, and a forecast that relies on them closing this quarter.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Marketing Handed It Off — Did Sales Ever Pick It Up?",
       "angle": "handoff-gaps",
       "brief": "The gap between marketing and sales is where leads quietly die. This post shows monday.com teams how to find the records that crossed the handoff line but never got a real owner or first action.",
@@ -29,5 +22,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-22T06:01:02.710Z"
+  "last_updated": "2026-12-23T06:01:03.185Z"
 }
