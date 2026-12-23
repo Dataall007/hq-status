@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T03:00:02.670Z",
+  "last_updated": "2026-12-23T06:01:01.654Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -93,7 +93,7 @@
         }
       },
       "blog_progress": {
-        "posts_published": 124,
+        "posts_published": 125,
         "posts_in_queue": 1,
         "calendar_planned": 8,
         "focus": "monday.com SEO",
