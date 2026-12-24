@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Marketing Handed It Off — Did Sales Ever Pick It Up?",
-      "angle": "handoff-gaps",
-      "brief": "The gap between marketing and sales is where leads quietly die. This post shows monday.com teams how to find the records that crossed the handoff line but never got a real owner or first action.",
-      "description": "H2s: Where handoff gaps happen in monday.com; The difference between assigned and actually owned; Signs a lead was dropped at the handoff; Checking owner coverage and first response in monday.com; CRM Audit Tool as the handoff health check. Target keyword: sales marketing handoff monday.com CRM. Concrete example: 11 leads marked as passed to sales over 30 days, six with no logged activity and four with no owner.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Reps Are Back From Break — Your Pipeline Isn't Ready",
       "angle": "post-vacation",
       "brief": "Returning from time off to a pipeline nobody touched is a specific, recoverable problem — if you triage in the right order. This post gives monday.com users a clear catch-up sequence.",
@@ -22,5 +15,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-23T06:01:03.185Z"
+  "last_updated": "2026-12-24T06:01:09.813Z"
 }
