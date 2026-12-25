@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Reps Are Back From Break — Your Pipeline Isn't Ready",
-      "angle": "post-vacation",
-      "brief": "Returning from time off to a pipeline nobody touched is a specific, recoverable problem — if you triage in the right order. This post gives monday.com users a clear catch-up sequence.",
-      "description": "H2s: Why pipelines decay faster than you expect; What to check first when you're back; Deals that moved while you were out vs deals that should have moved; The catch-up order that matters; CRM Audit Tool as the re-entry check. Target keyword: monday.com pipeline review after holiday. Concrete example: a rep returning after 10 days to find three close dates now in the past and two deals with no owner after a colleague left.",
-      "product": "crm-audit"
-    },
-    {
       "title": "No Ops Person? Here Is the CRM Routine That Still Works",
       "angle": "small-team",
       "brief": "Small teams skip CRM hygiene because there's no one dedicated to it — but the minimum that actually works is simpler than most people think. This post gives a sustainable, no-ops routine for monday.com users.",
@@ -15,5 +8,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-24T06:01:09.813Z"
+  "last_updated": "2026-12-25T06:01:02.208Z"
 }
