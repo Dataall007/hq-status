@@ -1,12 +1,4 @@
 {
-  "queue": [
-    {
-      "title": "No Ops Person? Here Is the CRM Routine That Still Works",
-      "angle": "small-team",
-      "brief": "Small teams skip CRM hygiene because there's no one dedicated to it — but the minimum that actually works is simpler than most people think. This post gives a sustainable, no-ops routine for monday.com users.",
-      "description": "H2s: Why small teams abandon CRM hygiene; The fields and checks that actually matter at five people; What you can safely ignore; A 15-minute weekly routine that holds; CRM Audit Tool as the weekly trigger. Target keyword: monday.com CRM hygiene small team. Concrete example: a five-person team that reduced pipeline noise by cutting their tracked fields from 22 to 9 and running one weekly board check.",
-      "product": "crm-audit"
-    }
-  ],
-  "last_updated": "2026-12-25T06:01:02.208Z"
+  "queue": [],
+  "last_updated": "2026-12-26T06:01:03.308Z"
 }
