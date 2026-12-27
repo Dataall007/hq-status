@@ -1,4 +1,54 @@
 {
-  "queue": [],
-  "last_updated": "2026-12-26T06:01:03.308Z"
+  "queue": [
+    {
+      "title": "The Deal Aging Report Nobody Runs in monday.com",
+      "angle": "deal-aging",
+      "brief": "Most teams track stage and owner but never ask how long a deal has actually been sitting there. This post shows how to spot deals that have quietly aged past any reasonable sales cycle — and what to do about each one.",
+      "description": "H2s: What deal aging actually means (and what it isn't); How long is too long — by stage; The deals that age fastest and why; How to surface aging deals in monday.com today; What to do once you find them. Target keyword: deal aging monday.com. Concrete example: a deal sitting in Negotiation for 47 days with no update and a close date three weeks in the past.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "When Your CRM Report and Your Board Tell Different Stories",
+      "angle": "reporting-trust",
+      "brief": "Two people pull numbers from the same monday.com workspace and get two different pipeline totals. This post explains the most common reasons it happens and how to land on one number everyone trusts.",
+      "description": "H2s: Why monday.com reports disagree more often than teams expect; The three filter settings that silently change your total; Board-level vs dashboard-level: what each one counts; How to audit which number is right; Picking one source of truth and sticking to it. Target keyword: monday.com pipeline report discrepancy. Concrete example: a sales manager seeing £180k on the dashboard while a rep's board filter shows £140k — same workspace, different filters.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Stage Names That Confuse Reps Are Costing You Forecast Accuracy",
+      "angle": "stage-consistency",
+      "brief": "If two reps define 'Qualified' differently, every stage count in your pipeline is unreliable. This post walks through how to audit stage definitions before you trust any distribution report.",
+      "description": "H2s: Why stage names drift in meaning over time; The signs a stage means different things to different reps; How to write exit criteria that actually stick; Auditing one stage before trusting your whole pipeline; What to fix first if the whole pipeline is affected. Target keyword: monday.com pipeline stage definitions. Concrete example: three reps with deals in 'Proposal Sent' — one sent a deck, one sent a formal quote, one just mentioned pricing on a call.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Deals Closed Won With No Revenue Recorded — A Quiet Forecast Problem",
+      "angle": "value-missing",
+      "brief": "Marking a deal won feels like the finish line, but if the value field is blank the win adds nothing to your revenue total. This post explains why it keeps happening and how to find every instance of it in monday.com.",
+      "description": "H2s: Why value fields go unfilled even after a deal closes; What blank revenue does to your pipeline and reporting; The difference between pipeline value and recorded revenue; How to audit closed-won deals for missing amounts in monday.com; Making the field mandatory before the next deal closes. Target keyword: monday.com closed won no revenue. Concrete example: a team celebrating five wins in a quarter while their revenue dashboard shows £0 against each one because the amount column was never filled.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "What Happens to Deals When a Rep Leaves and Nobody Audits Them",
+      "angle": "unowned-records",
+      "brief": "When a rep exits, their deals don't disappear — they just sit there, owned by someone who no longer exists. This post covers how to find every orphaned deal in monday.com and reassign them before they go cold.",
+      "description": "H2s: How records go unowned when someone leaves; Why these deals are invisible to the rest of the team; The monday.com columns that reveal ownership gaps; Running an unowned-record audit in under 20 minutes; Assigning deals without creating confusion or conflict. Target keyword: monday.com unowned deals rep left. Concrete example: a departing rep who had 12 open deals — six were spotted quickly, the other six sat untouched for six weeks because nobody thought to look.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "5 Fields Your Team Skips at Deal Creation — and Which Ones Matter",
+      "angle": "data-completeness",
+      "brief": "Not every blank field matters, but some gaps make it impossible to forecast, assign, or prioritise. This post identifies the five fields that cause the most downstream problems in monday.com and how to fix them without a data-entry project.",
+      "description": "H2s: Why fields go blank at creation (it's not laziness); The fields that look optional but break your reports; The ones that genuinely don't matter at this stage; How to audit field completeness across your board today; Making the five fields unavoidable without slowing reps down. Target keyword: monday.com deal fields incomplete. Concrete example: a team whose pipeline total is unreliable because deal value, close date, and owner are all optional at creation and rarely filled in.",
+      "product": "crm-audit"
+    },
+    {
+      "title": "Your CRM Has Stale Leads Nobody Admitted Were Dead",
+      "angle": "stale-vs-closed",
+      "brief": "Some deals are lost but never marked that way — they just sit in the pipeline, inflating the number and nobody touches them. This post gives teams a clear rule for deciding when a stalled deal should be called and how to close it without a debate.",
+      "description": "H2s: The difference between stalled and lost; Why teams avoid marking deals closed lost; What leaving them open actually costs; A simple rule for when to call it; How to run a stale-deal review in monday.com without a long meeting. Target keyword: monday.com stalled deals closed lost. Concrete example: a pipeline with eleven deals untouched for more than 45 days — none marked lost, all still counted in the monthly forecast.",
+      "product": "crm-audit"
+    }
+  ],
+  "last_updated": "2026-12-27T05:00:34.522Z"
 }
