@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "The Deal Aging Report Nobody Runs in monday.com",
-      "angle": "deal-aging",
-      "brief": "Most teams track stage and owner but never ask how long a deal has actually been sitting there. This post shows how to spot deals that have quietly aged past any reasonable sales cycle — and what to do about each one.",
-      "description": "H2s: What deal aging actually means (and what it isn't); How long is too long — by stage; The deals that age fastest and why; How to surface aging deals in monday.com today; What to do once you find them. Target keyword: deal aging monday.com. Concrete example: a deal sitting in Negotiation for 47 days with no update and a close date three weeks in the past.",
-      "product": "crm-audit"
-    },
-    {
       "title": "When Your CRM Report and Your Board Tell Different Stories",
       "angle": "reporting-trust",
       "brief": "Two people pull numbers from the same monday.com workspace and get two different pipeline totals. This post explains the most common reasons it happens and how to land on one number everyone trusts.",
@@ -50,5 +43,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-27T05:00:34.522Z"
+  "last_updated": "2026-12-27T06:01:02.615Z"
 }
