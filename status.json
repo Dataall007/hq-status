@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T03:00:02.214Z",
+  "last_updated": "2026-12-27T05:00:36.115Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -179,9 +179,9 @@
       "error": null
     },
     "bar-weekly-plan": {
-      "lastRun": "2026-12-20T05:00:56.346Z",
+      "lastRun": "2026-12-27T05:00:36.115Z",
       "status": "success",
-      "lastAction": "weekly plan sent: 7 topics (2 attempts)",
+      "lastAction": "weekly plan sent: 7 topics (1 attempt)",
       "error": null
     }
   },
