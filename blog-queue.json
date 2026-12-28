@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "When Your CRM Report and Your Board Tell Different Stories",
-      "angle": "reporting-trust",
-      "brief": "Two people pull numbers from the same monday.com workspace and get two different pipeline totals. This post explains the most common reasons it happens and how to land on one number everyone trusts.",
-      "description": "H2s: Why monday.com reports disagree more often than teams expect; The three filter settings that silently change your total; Board-level vs dashboard-level: what each one counts; How to audit which number is right; Picking one source of truth and sticking to it. Target keyword: monday.com pipeline report discrepancy. Concrete example: a sales manager seeing £180k on the dashboard while a rep's board filter shows £140k — same workspace, different filters.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Stage Names That Confuse Reps Are Costing You Forecast Accuracy",
       "angle": "stage-consistency",
       "brief": "If two reps define 'Qualified' differently, every stage count in your pipeline is unreliable. This post walks through how to audit stage definitions before you trust any distribution report.",
@@ -43,5 +36,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-27T06:01:02.615Z"
+  "last_updated": "2026-12-28T06:01:04.133Z"
 }
