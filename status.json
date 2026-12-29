@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T06:01:04.969Z",
+  "last_updated": "2026-12-29T06:01:08.188Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -106,7 +106,7 @@
           ]
         }
       },
-      "last_action": "blog published: when-your-crm-report-and-your-board-tell-different-stories-2026-12-28",
+      "last_action": "blog published: stage-names-that-confuse-reps-are-costing-you-forecast-accuracy-2026-12-29",
       "next_scheduled": "כל יום 08:00 — פוסט CRM Audit | שישי 12:00 — הצעת LinkedIn | ראשון 07:00 — תכנון שבועי",
       "tasks": [
         {
@@ -155,9 +155,9 @@
   },
   "agent_runs": {
     "bar-blog": {
-      "lastRun": "2026-12-28T06:01:05.802Z",
+      "lastRun": "2026-12-29T06:01:08.188Z",
       "status": "success",
-      "lastAction": "blog published: when-your-crm-report-and-your-board-tell-different-stories-2026-12-28",
+      "lastAction": "blog published: stage-names-that-confuse-reps-are-costing-you-forecast-accuracy-2026-12-29",
       "error": null
     },
     "bar-linkedin": {
