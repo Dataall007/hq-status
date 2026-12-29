@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Stage Names That Confuse Reps Are Costing You Forecast Accuracy",
-      "angle": "stage-consistency",
-      "brief": "If two reps define 'Qualified' differently, every stage count in your pipeline is unreliable. This post walks through how to audit stage definitions before you trust any distribution report.",
-      "description": "H2s: Why stage names drift in meaning over time; The signs a stage means different things to different reps; How to write exit criteria that actually stick; Auditing one stage before trusting your whole pipeline; What to fix first if the whole pipeline is affected. Target keyword: monday.com pipeline stage definitions. Concrete example: three reps with deals in 'Proposal Sent' — one sent a deck, one sent a formal quote, one just mentioned pricing on a call.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Deals Closed Won With No Revenue Recorded — A Quiet Forecast Problem",
       "angle": "value-missing",
       "brief": "Marking a deal won feels like the finish line, but if the value field is blank the win adds nothing to your revenue total. This post explains why it keeps happening and how to find every instance of it in monday.com.",
@@ -36,5 +29,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-28T06:01:04.133Z"
+  "last_updated": "2026-12-29T06:01:06.563Z"
 }
