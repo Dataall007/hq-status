@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "Deals Closed Won With No Revenue Recorded — A Quiet Forecast Problem",
-      "angle": "value-missing",
-      "brief": "Marking a deal won feels like the finish line, but if the value field is blank the win adds nothing to your revenue total. This post explains why it keeps happening and how to find every instance of it in monday.com.",
-      "description": "H2s: Why value fields go unfilled even after a deal closes; What blank revenue does to your pipeline and reporting; The difference between pipeline value and recorded revenue; How to audit closed-won deals for missing amounts in monday.com; Making the field mandatory before the next deal closes. Target keyword: monday.com closed won no revenue. Concrete example: a team celebrating five wins in a quarter while their revenue dashboard shows £0 against each one because the amount column was never filled.",
-      "product": "crm-audit"
-    },
-    {
       "title": "What Happens to Deals When a Rep Leaves and Nobody Audits Them",
       "angle": "unowned-records",
       "brief": "When a rep exits, their deals don't disappear — they just sit there, owned by someone who no longer exists. This post covers how to find every orphaned deal in monday.com and reassign them before they go cold.",
@@ -29,5 +22,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-29T06:01:06.563Z"
+  "last_updated": "2026-12-30T06:01:03.089Z"
 }
