@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T06:01:08.188Z",
+  "last_updated": "2026-12-30T03:00:01.008Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -458,7 +458,7 @@
       "issue": "DNS propagation in progress"
     }
   },
-  "routine_email_last_sent": "2026-12-29",
+  "routine_email_last_sent": "2026-12-30",
   "roadmap": {
     "now": [
       {
