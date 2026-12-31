@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "What Happens to Deals When a Rep Leaves and Nobody Audits Them",
-      "angle": "unowned-records",
-      "brief": "When a rep exits, their deals don't disappear — they just sit there, owned by someone who no longer exists. This post covers how to find every orphaned deal in monday.com and reassign them before they go cold.",
-      "description": "H2s: How records go unowned when someone leaves; Why these deals are invisible to the rest of the team; The monday.com columns that reveal ownership gaps; Running an unowned-record audit in under 20 minutes; Assigning deals without creating confusion or conflict. Target keyword: monday.com unowned deals rep left. Concrete example: a departing rep who had 12 open deals — six were spotted quickly, the other six sat untouched for six weeks because nobody thought to look.",
-      "product": "crm-audit"
-    },
-    {
       "title": "5 Fields Your Team Skips at Deal Creation — and Which Ones Matter",
       "angle": "data-completeness",
       "brief": "Not every blank field matters, but some gaps make it impossible to forecast, assign, or prioritise. This post identifies the five fields that cause the most downstream problems in monday.com and how to fix them without a data-entry project.",
@@ -22,5 +15,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-30T06:01:03.089Z"
+  "last_updated": "2026-12-31T06:01:02.588Z"
 }
