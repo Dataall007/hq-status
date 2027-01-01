@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T03:00:00.554Z",
+  "last_updated": "2027-01-01T03:00:02.305Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -167,9 +167,9 @@
       "error": null
     },
     "routine-email": {
-      "lastRun": "2026-12-31T03:00:03.039Z",
+      "lastRun": "2027-01-01T03:00:02.305Z",
       "status": "success",
-      "lastAction": "daily email sent — ☀️ בוקר טוב — יום חמישי, 31 בדצמבר 2026 | סיכום שבועי",
+      "lastAction": "daily email sent — ☀️ בוקר טוב — יום שישי, 1 בינואר 2027 | סיכום חודשי",
       "error": null
     },
     "bclarity-routine": {
