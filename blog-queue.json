@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "title": "5 Fields Your Team Skips at Deal Creation — and Which Ones Matter",
-      "angle": "data-completeness",
-      "brief": "Not every blank field matters, but some gaps make it impossible to forecast, assign, or prioritise. This post identifies the five fields that cause the most downstream problems in monday.com and how to fix them without a data-entry project.",
-      "description": "H2s: Why fields go blank at creation (it's not laziness); The fields that look optional but break your reports; The ones that genuinely don't matter at this stage; How to audit field completeness across your board today; Making the five fields unavoidable without slowing reps down. Target keyword: monday.com deal fields incomplete. Concrete example: a team whose pipeline total is unreliable because deal value, close date, and owner are all optional at creation and rarely filled in.",
-      "product": "crm-audit"
-    },
-    {
       "title": "Your CRM Has Stale Leads Nobody Admitted Were Dead",
       "angle": "stale-vs-closed",
       "brief": "Some deals are lost but never marked that way — they just sit in the pipeline, inflating the number and nobody touches them. This post gives teams a clear rule for deciding when a stalled deal should be called and how to close it without a debate.",
@@ -15,5 +8,5 @@
       "product": "crm-audit"
     }
   ],
-  "last_updated": "2026-12-31T06:01:02.588Z"
+  "last_updated": "2027-01-01T06:01:02.157Z"
 }
