@@ -1,12 +1,4 @@
 {
-  "queue": [
-    {
-      "title": "Your CRM Has Stale Leads Nobody Admitted Were Dead",
-      "angle": "stale-vs-closed",
-      "brief": "Some deals are lost but never marked that way — they just sit in the pipeline, inflating the number and nobody touches them. This post gives teams a clear rule for deciding when a stalled deal should be called and how to close it without a debate.",
-      "description": "H2s: The difference between stalled and lost; Why teams avoid marking deals closed lost; What leaving them open actually costs; A simple rule for when to call it; How to run a stale-deal review in monday.com without a long meeting. Target keyword: monday.com stalled deals closed lost. Concrete example: a pipeline with eleven deals untouched for more than 45 days — none marked lost, all still counted in the monthly forecast.",
-      "product": "crm-audit"
-    }
-  ],
-  "last_updated": "2027-01-01T06:01:02.157Z"
+  "queue": [],
+  "last_updated": "2027-01-02T06:01:02.567Z"
 }
