@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T06:01:01.071Z",
+  "last_updated": "2027-01-02T06:01:04.320Z",
   "projects": {
     "docuai": {
       "status": "approved_pending_pricing",
@@ -106,7 +106,7 @@
           ]
         }
       },
-      "last_action": "linkedin proposal: Proof | 1 בינואר 2027",
+      "last_action": "blog published: your-crm-has-stale-leads-nobody-admitted-were-dead-2027-01-02",
       "next_scheduled": "כל יום 08:00 — פוסט CRM Audit | שישי 12:00 — הצעת LinkedIn | ראשון 07:00 — תכנון שבועי",
       "tasks": [
         {
@@ -155,9 +155,9 @@
   },
   "agent_runs": {
     "bar-blog": {
-      "lastRun": "2027-01-01T06:01:03.472Z",
+      "lastRun": "2027-01-02T06:01:04.320Z",
       "status": "success",
-      "lastAction": "blog published: 5-fields-your-team-skips-at-deal-creation-and-which-ones-matter-2027-01-01",
+      "lastAction": "blog published: your-crm-has-stale-leads-nobody-admitted-were-dead-2027-01-02",
       "error": null
     },
     "bar-linkedin": {
